@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Kenzu \u0026 Kysra",
+  "description": "A beautiful, interactive dark red glossy romance website crafted by Kenzu for Kysra with dynamic countdowns, love letters, reasons, coupons, and interactive music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
